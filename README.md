@@ -100,9 +100,9 @@ Contributions, bug reports, and feature suggestions are welcome.
 
 ## 👨‍💻 Author
 
-**Akhil Bitra**
+**Pratik Tiwari**
 
-GitHub: [@akhilbitra100](https://github.com/akhilbitra100)
+GitHub: [@Pratik32077]((https://github.com/Pratik32077))
 
 ---
 
