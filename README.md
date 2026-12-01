@@ -4,15 +4,8 @@
 
 **MEDTRACKER** is a modern, privacy-focused Android application designed to make medication management effortless, intelligent, and accessible. Built with Jetpack Compose and integrated with Google's Gemini API, it helps users digitize prescriptions with AI camera scanning, consult an AI pharmacotherapy assistant, manage dose schedules, track refill inventories, and monitor adherence history.
 
-**Repository:** [akhilbitra100/MEDTRACKER](https://github.com/akhilbitra100/MEDTRACKER)
 
 ---
-
-## 📥 Download MEDTRACKER
-
-Download the latest Android APK from [GitHub Releases](https://github.com/akhilbitra100/MEDTRACKER/releases).
-
-Download the APK, open it on your Android device, and allow installation from that source if prompted.
 
 ---
 
